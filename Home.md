@@ -10,9 +10,9 @@ Welcome to the Rainmaker wiki!
 - Pick local root
 - Pick sync type (Only unison for now)
 - Hope to one day also support:
--- rsync
--- csync
---*With options to have rainmaker manage conflicts and integrate with a server
+- - rsync
+- - csync
+- - *With options to have rainmaker manage conflicts and integrate with a server
 - Enter server address
 
 example:
