@@ -1,26 +1,21 @@
 Welcome to the Rainmaker wiki!
 
+Status: Not even Pre-Alpha
+
+# What Works #
+* Almost nothing at this point, we are not even pre-alpha
+
 # Roadmap #
-* Support for multiple sync backends
--csync
--rsync
--unison
+* Alpha Release
+* * Client interface (CLI)
+* * TCP Amp Server
+* * UDP Discovery Server - Broadcast server
+* * Sync non conflicting changes over TCP Amp server
 
-* Client installer (CLI):
-- Pick local root
-- Pick sync type (Only unison for now)
-- Hope to one day also support:
-- - rsync
-- - csync
-- - *With options to have rainmaker manage conflicts and integrate with a server
-- Enter server address
+* Beta Release
+* * HTTP Server for config UI
+* * Conflict Management
+* * Read Only Shares
+* * Partial Shares
 
-example:
-
-~~~
-# Ask questions if not all of the information is given
-python rainmaker.py -t unison -c -p 22 -i /home/hattb/.ssh/rainmaker_rsa.pub --local /home/hattb/sync --remote 192.168.1.9/rainmaker
-# Create profiles in .rainmaker and .unison directories
-~~~
-* Client installer (GUI/qt4):
 
