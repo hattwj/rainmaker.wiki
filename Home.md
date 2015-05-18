@@ -4,8 +4,8 @@ Status: Not even Pre-Alpha
 
 # What Works #
 * Almost nothing at this point, we are not even pre-alpha
-* Alpha expected around February 2014
-* Beta expected around May 2014
+* Alpha expected around September 2015
+* Beta expected around December 2015
 
 # Roadmap #
 ## Alpha Release ##
